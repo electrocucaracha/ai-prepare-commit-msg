@@ -16,5 +16,6 @@ and follow the Vim usage guide.
 | [How to uninstall](how-to-uninstall.md)                         | Remove the hook from a repository                    |
 | [Choose commit types with a decision model](decision-models.md) | Select a Conventional Commit type with Jev or Ollaya |
 | [Add a custom LLM provider](custom-providers.md)                | Route model calls through your own backend           |
+| [Use an Ollama server on another machine](remote-ollama.md)     | Generate messages with a remote Ollama model         |
 | [Track usage and AI savings](telemetry.md)                      | Export telemetry and interpret usage and savings     |
 | [Use Vim without a Git hook](vim-integration.md)                | Generate a message from a Vim commit buffer          |

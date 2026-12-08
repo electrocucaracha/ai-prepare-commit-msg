@@ -288,6 +288,15 @@ export LITELLM_PROXY_API_BASE=https://your-litellm-proxy.example
 export LITELLM_PROXY_API_KEY="your-proxy-api-key"
 ```
 
+### Ollama on another machine
+
+```bash
+export OLLAMA_API_BASE=http://ollama-host.example:11434
+export LITELLM_PROXY_MODEL=ollama_chat/llama3.1
+```
+
+See [Use an Ollama server on another machine](../how-to-guides/remote-ollama.md).
+
 ### GitHub Copilot
 
 ```bash
