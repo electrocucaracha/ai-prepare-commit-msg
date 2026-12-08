@@ -13,6 +13,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [20.16.4] - 2026-12-04
+
+### Changed
+
+- Updated several dependencies to their latest versions. [3dda2cc0](https://github.com/electrocucaracha/ai-prepare-commit-msg/commit/3dda2cc00fbbc205731ca8cb0d83ca7327a36c08)
+
+## [20.16.3] - 2026-11-27
+
+### Changed
+
+- Updated several dependencies in the project's configuration files, including uv, markdownlint-cli, and charset-normalizer, which may impact the project's build and testing processes. [1a575d61](https://github.com/electrocucaracha/ai-prepare-commit-msg/commit/1a575d612ecb033db233b0619c79d465f886b202)
+
+## [20.16.2] - 2026-11-20
+
+### Changed
+
+- Updated CI workflows and pre-commit config to the latest versions, incorporating upstream improvements and fixes. [335bc81f](https://github.com/electrocucaracha/ai-prepare-commit-msg/commit/335bc81fcefe16c0447e5bb168860007033f5eec)
+
+## [20.16.1] - 2026-11-20
+
+### Changed
+
+- Refined markdown-link-check configuration to improve link check reliability by generalizing the pattern that ignores YouTube links, removing an incorrect filename pattern, and enabling retries on HTTP 429 responses. [b3c794ad](https://github.com/electrocucaracha/ai-prepare-commit-msg/commit/b3c794adde744f22e7583ef5183c7d2838f50dc9)
+
 ## [20.16.0] - 2026-11-20
 
 ### Added
