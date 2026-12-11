@@ -105,7 +105,7 @@ function! s:GenerateCommitMessage()
   echo 'Generating commit message from staged changes...'
   redraw
   set autoread
-  execute '!uvx --from ai-prepare-commit prepare-commit'
+  execute '!uvx --from git+https://github.com/electrocucaracha/ai-prepare-commit-msg.git prepare-commit'
   let l:exit_code = v:shell_error
   let &autoread = l:autoread
 
