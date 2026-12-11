@@ -1,0 +1,1 @@
+{"category": "Added", "changelog_entry": "A new how-to guide documents connecting to an Ollama server running on a different host, clarifying that OLLAMA_API_BASE is the setting Lite", "summary": "A new how-to guide documents connecting to an Ollama server running on a different host, clarifying that OLLAMA_API_BASE is the setting Lite", "version": 1}
