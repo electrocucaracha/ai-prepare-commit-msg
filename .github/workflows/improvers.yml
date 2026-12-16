@@ -20,7 +20,7 @@ jobs:
       contents: write
       pull-requests: write
       issues: write
-    uses: electrocucaracha/gh-workflows/.github/workflows/improvers.yml@fb68502676e381616d2f5d6ceef9b25eb3e8e2f9 # v15.0.0
+    uses: electrocucaracha/gh-workflows/.github/workflows/improvers.yml@46e058d724f9835c02799e6550164de3d8dd5fbb # v15.2.0
     secrets:
       COPILOT_TOKEN: ${{ secrets.COPILOT_TOKEN }}
       COPILOT_TOKEN_EXPIRES_AT: ${{ secrets.COPILOT_TOKEN_EXPIRES_AT }}
