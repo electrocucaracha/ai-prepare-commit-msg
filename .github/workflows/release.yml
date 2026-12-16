@@ -15,4 +15,4 @@ jobs:
   release:
     permissions:
       contents: write
-    uses: electrocucaracha/gh-workflows/.github/workflows/release.yml@f0799c6397ce4128ab61ab1d93947afd9e14caba # v15.2.3
+    uses: electrocucaracha/gh-workflows/.github/workflows/release.yml@956aba63ab3a42271da15b06dbdf699108fae2e1 # v16.0.0
