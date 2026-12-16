@@ -13,6 +13,42 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [20.18.4] - 2026-12-16
+
+### Changed
+
+- Updated project dependencies to leverage the latest versions of reusable workflows and lockfile dependencies, ensuring consistent execution and resolution of dependencies within existing requirements. [ea170e7a](https://github.com/electrocucaracha/ai-prepare-commit-msg/commit/ea170e7a0215d168c56943c7e4cb5a34641e4e35)
+
+## [20.18.3] - 2026-12-15
+
+### Changed
+
+- Routine maintenance expands the janitor agent's granted capabilities to include reading, editing, and command execution, materially increasing what that automation can do in a repository. [f14f6bdb](https://github.com/electrocucaracha/ai-prepare-commit-msg/commit/f14f6bdbe4352e97ba8745653774c96f944965ae)
+
+## [20.18.2] - 2026-12-11
+
+### Changed
+
+- Routine maintenance bump that refreshes pinned tooling versions without changing project behavior. [2b96a7c7](https://github.com/electrocucaracha/ai-prepare-commit-msg/commit/2b96a7c7a434cf01fa0ed3ff97f6ae73032d95e7)
+
+## [20.18.1] - 2026-12-10
+
+### Changed
+
+- The installation guide now directs users to obtain the commit message generation tool straight from the project repository instead of a published package, so the documented steps no longer depend on that package name being available. [a66a7c27](https://github.com/electrocucaracha/ai-prepare-commit-msg/commit/a66a7c271a613a9c045450f375451f15060c063a)
+
+## [20.18.0] - 2026-12-08
+
+### Added
+
+- A new how-to guide documents connecting to an Ollama server running on a different host, clarifying that OLLAMA_API_BASE is the setting Lite [2d35a10a](https://github.com/electrocucaracha/ai-prepare-commit-msg/commit/2d35a10a52407189224b5bb73ba085fef7f313ef)
+
+## [20.17.0] - 2026-12-08
+
+### Added
+
+- The changelog now documents the four releases published after the previous tagged version, bringing the recorded history in line with the actual tags. [0d37f470](https://github.com/electrocucaracha/ai-prepare-commit-msg/commit/0d37f4700d4c3b8f02db09e2381b7e1bd7e67c25)
+
 ## [20.16.4] - 2026-12-04
 
 ### Changed
